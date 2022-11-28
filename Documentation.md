@@ -50,5 +50,8 @@ Our group and the stakeholder have ran multiple tests together to ensure that th
 * Textfield validation for the two textfields at the beginning of the application.
 * Buttons take you to the correct pages.
 
+***
+
 ### Bugs:
-* Upon making the button sizes percentages from the fixed sized that we initially had, the application screen seems to move up when playing the game. (Note that this only happens when pressing the first button of the game)
+* Game1: Upon making the button sizes percentages from the fixed sizes that we initially had, the application screen seems to move up when playing the game. (Note that this only happens when the user first presses any of the 1-9 buttons)
+* Game2: No bugs here!
