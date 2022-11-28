@@ -34,11 +34,11 @@ In order to test on an actual phone, connect the phone to the Mac you are runnin
 
 ### Server/Postman Instructions:
 Our mock server can be found here: https://68f21c9d-8c26-4281-b296-1e4d5504c672.mock.pstmn.io/.
-This mock server was created using Postman. This URL is linked in our project under the “JSON.swift” file. If you wish to create your own mock server, you can head to postman and navigate to the “mock server” tab. There you can create a new mock server. If you decide to create a new mock server, you can add the new URL to the “link” variable in the ```IOSHapticApplication/Haptic Performance Platform/JSON.swift``` file. If you wish to change the JSON object that the mock server returns then you will also need to change the API struct that is in the “JSON” file to exactly match the object that is returned by your mock server.
+This mock server was created using Postman. This URL is linked in our project under the “JSON.swift” file. If you wish to create your own mock server, you can head to postman and navigate to the “mock server” tab. There you can create a new mock server. If you decide to create a new mock server, you can add the new URL to the “link” variable in the ```IOSHapticApplication/Haptic Performance Platform/JSON.swift``` file. If you wish to change the JSON object that the mock server returns then you will also need to change the API struct that is in the “JSON.swift” file to exactly match the object that is returned by your mock server.
 
 ***
 
-### Tests and Demos Examples:
+### Tests:
 Our group and the stakeholder have ran multiple tests together to ensure that the application runs as expected in a physical iPhone. During this process, we fixed many bugs that were not noticeable when we ran through the application virtually. Therefore, it was really important for me and my team to test the application with an iPhone and not only through the simulator. Some–but not all–of the tests that we did were: 
 * Check that the API was correctly being called.
 * Check that the application was correctly using the JSON object returned by the API.
@@ -49,3 +49,6 @@ Our group and the stakeholder have ran multiple tests together to ensure that th
 * Make sure that the user flips all radio buttons before being able to move to the next screen.
 * Textfield validation for the two textfields at the beginning of the application.
 * Buttons take you to the correct pages.
+
+### Bugs:
+* Upon making the button sizes percentages from the fixed sized that we initially had, the application screen seems to move up when playing the game. (Note that this only happens when pressing the first button of the game)
