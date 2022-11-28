@@ -2,6 +2,8 @@
 
 * The goal of this project is to create an application that tests human responses to Haptics. This application will feature 
 
+***
+
 ### Usage And Installation Instructions:
 * **Xcode:**
 The iOS Haptic App is run and created on Xcode and is coded in the iOS frontend language Swift. In order to run and continue working on the application, you must first have a Mac as iOS can only be developed on an Apple computer. Once you have your computer, head to the app store and download the application called Xcode. This will take a long time to download but once it's finished, your integrated development environment is ready to go! 
