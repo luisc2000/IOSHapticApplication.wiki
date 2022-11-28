@@ -1,1 +1,1 @@
-# Welcome to the IOSHapticApplication wiki!
+### # Welcome to the IOSHapticApplication wiki!
