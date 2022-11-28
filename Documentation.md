@@ -1,6 +1,6 @@
 ### Application Overview: 
 
-* The goal of this project is to create an application that tests human responses to Haptics. This application will feature 
+* The goal of this project is to create an application that tests human responses to Haptics.
 
 ***
 
@@ -53,5 +53,5 @@ Our group and the stakeholder have ran multiple tests together to ensure that th
 ***
 
 ### Bugs:
-* Game1: Upon making the button sizes percentages from the fixed sizes that we initially had, the application screen seems to move up when playing the game. (Note that this only happens when the user first presses any of the 1-9 buttons)
-* Game2: No bugs here!
+* Game 1: Upon making the button sizes percentages from the fixed sizes that we initially had, the application screen seems to move up when playing the game. (Note that this only happens when the user first presses any of the 1-9 buttons)
+* Game 2: No bugs here!
